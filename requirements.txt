@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+langgraph
+langgraph-checkpoint-sqlite
+langchain-groq
+langchain-huggingface
+sentence-transformers
+chromadb
